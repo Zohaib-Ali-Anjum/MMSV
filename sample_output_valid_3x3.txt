@@ -1,0 +1,12 @@
+Thread ID-2: Column checks completed.
+Thread ID-4: Uniqueness check completed.
+Thread ID-3: Diagonal checks completed.
+Thread ID-1: Row checks completed.
+
+--- Magic Square Report ---
+Rows: All Valid
+Cols: All Valid
+Diags: All Valid
+Unique: Passed
+Final Score: 9 / 9
+RESULT: VALID MAGIC SQUARE
